@@ -42,8 +42,19 @@
       ],
       "relationship": "formalizes",
       "id": "https://github.com/macgregor-sudo/cartan-cubic-planes/releases/tag/v1.0.0",
-      "location": "Theorem A, Theorem B and the results indexed in docs/PAPER-COVERAGE.tsv",
-      "note": "The paper is published on Hexagon as 2611.01171 and is attached to the v1.0.0 release of this repository as a PDF and its TeX source. The repository's README and docs/PAPER-COVERAGE.tsv identify its numbered statements and the corresponding Lean declarations."
+      "location": "Theorem A, Theorem B and the numbered results of version 3 indexed in the column paper_v3 of docs/PAPER-COVERAGE.tsv",
+      "note": "The paper is published on Hexagon as 2611.01171 and is attached to the v1.0.0 release of this repository as a PDF and its TeX source. Version 3 (29 November 2026) divides version 2 into this paper and a companion, listed separately below. The repository's README and docs/PAPER-COVERAGE.tsv identify the numbered statements of both documents, with their numbers in version 2, and the corresponding Lean declarations."
+    },
+    {
+      "type": "paper",
+      "title": "Companion to 'On the planes of Cartan's cubics and the missing seven'",
+      "authors": [
+        "Robert R. MacGregor"
+      ],
+      "relationship": "formalizes",
+      "id": "https://hexagonmath.org/abs/2611.01171",
+      "location": "Theorem C and the numbered results indexed in the column companion_v3 of docs/PAPER-COVERAGE.tsv",
+      "note": "The companion belongs to version 3 (29 November 2026) of the Hexagon record 2611.01171. It contains the results of version 2 of the paper that the paper does not use, with their proofs, among them Theorem C on closed decompositions (Theorem A(ii) of version 2). The paper does not rely on the companion."
     },
     {
       "type": "paper",
@@ -225,8 +236,8 @@
         "M. Hall, Jr."
       ],
       "relationship": "background",
-      "location": "2nd ed., Wiley, New York, 1986. Order-three projective planes.",
-      "note": "The manuscript cites the classical uniqueness of the order-three projective plane. The Lean proof constructs affine incidence coordinates.",
+      "location": "2nd ed., Wiley, New York, 1986, §12.3, Eq. (12.3.2), p. 207, and Theorem 12.3.3, pp. 208–209",
+      "note": "The companion cites the unique projective completion of an affine plane to identify the closed sets of four planes at 52 positive shares with the lines of the projective plane of order three. The Lean proof constructs affine incidence coordinates.",
       "id": "Wiley, New York, 1986, 2nd edition"
     },
     {
@@ -522,7 +533,7 @@
     "notes": "Separate AI reviewers checked manuscript arguments and matched numbered statements to Lean declarations, including the standalone comparison statements. The review recorded here is AI review."
   },
   "status": {
-    "scope": "Thirteen declarations selected in comparator.json. The statement module imports only Mathlib. The development uses pinned Mathlib and Albert Sequential Measurements and includes four attributed Tau Ceti source files. docs/PAPER-COVERAGE.tsv indexes the broader development against the paper.",
+    "scope": "Thirteen declarations selected in comparator.json. The statement module imports only Mathlib. The development uses pinned Mathlib and Albert Sequential Measurements and includes four attributed Tau Ceti source files. docs/PAPER-COVERAGE.tsv indexes the broader development against the paper and its companion.",
     "permitted_axioms": [
       "propext",
       "Classical.choice",
